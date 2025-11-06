@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # test-project
 
 ## Project setup
@@ -22,3 +23,6 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+=======
+# quizbgd
+>>>>>>> 9ad2febb2538005de05d32f3c9205e2ecb9af6ef
