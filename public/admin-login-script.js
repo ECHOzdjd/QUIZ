@@ -45,11 +45,12 @@ adminLoginForm.addEventListener("submit", async (e) => {
 
         if (data.code === 1) {
             // 检查是否是管理员
-            if (data.role && data.role === 'admin') {
+            const responseData = data.data;
+            if (responseData && responseData.role && responseData.role === 'admin') {
                 // 保存管理员token
-                localStorage.setItem("adminToken", data.data);
+                localStorage.setItem("adminToken", responseData.token);
                 localStorage.setItem("adminUsername", username);
-                localStorage.setItem("role", data.role);
+                localStorage.setItem("role", responseData.role);
                 
                 alert("登录成功！");
                 // 跳转到管理后台

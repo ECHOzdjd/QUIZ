@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Quiz前后端系统快速启动指南
 
 ## 一、本地开发环境快速启动
@@ -168,6 +167,3 @@ sudo netstat -tlnp | grep -E '8080|8081|8082'
 ## 技术支持
 
 详细部署文档请参阅: `DEPLOYMENT.md`
-=======
-# quizbgd
->>>>>>> 9ad2febb2538005de05d32f3c9205e2ecb9af6ef
