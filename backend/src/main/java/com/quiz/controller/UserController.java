@@ -28,12 +28,16 @@ public class UserController {
     public Result login(@RequestBody Map<String, String> loginData) {
         String username = loginData.get("username");
         String password = loginData.get("password");
+        
+        System.out.println("用户登录请求 - username: " + username + ", password: " + password);
 
         if (StringUtils.isAnyBlank(username, password)) {
             return Result.error("用户名或密码为空");
         }
 
         User user = userService.login(username, password);
+        System.out.println("查询用户结果: " + user);
+        
         if (user != null) {
             Claims claims = Jwts.claims();
             claims.put("id", user.getId());
@@ -54,6 +58,7 @@ public class UserController {
             
             return result;
         } else {
+            System.out.println("用户登录失败 - 用户名或密码错误");
             return Result.error("用户登录失败");
         }
     }

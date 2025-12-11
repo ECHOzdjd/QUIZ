@@ -1,0 +1,1 @@
+﻿import org.springframework.util.DigestUtils; public class TestMD5 { public static void main(String[] args) { String password = "123456"; String md5 = DigestUtils.md5DigestAsHex(password.getBytes()); System.out.println("MD5 of 123456: " + md5); } }

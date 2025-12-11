@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理员登录 - Quiz系统</title>
+    <link rel="stylesheet" href="login-style.css" />
+</head>
+<body>
+    <div class="container">
+        <div class="screen active" id="admin-login-screen">
+            <h1>管理员登录</h1>
+            <p>请使用管理员账号登录后台管理系统</p>
+            
+            <form id="admin-login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="admin-username">用户名</label>
+                    <input 
+                        type="text" 
+                        id="admin-username" 
+                        placeholder="请输入管理员用户名" 
+                        required
+                    />
+                </div>
+                
+                <div class="form-group">
+                    <label for="admin-password">密码</label>
+                    <input 
+                        type="password" 
+                        id="admin-password" 
+                        placeholder="请输入密码" 
+                        required
+                    />
+                </div>
+                
+                <div class="error-message" id="admin-login-error"></div>
+                
+                <button type="submit" class="submit-btn">登录</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="admin-login-script.js"></script>
+</body>
+</html>

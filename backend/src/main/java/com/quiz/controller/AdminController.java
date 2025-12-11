@@ -55,7 +55,7 @@ public class AdminController {
             data.put("role", "admin");
             
             Result result = Result.success("管理员登录成功");
-            result.setData(token);
+            result.setData(data);
             return result;
         } else {
             return Result.error("用户名或密码错误");
